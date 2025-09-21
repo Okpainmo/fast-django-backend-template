@@ -4,12 +4,8 @@ __pycache__/
 .idea/
 
 # environments
-.env
 .env.template
 .env.dev
-.env.staging
-.env.production
-.env*
 
 env
 .venv/
@@ -21,3 +17,10 @@ db.sqlite3
 # extras
 readme-guide.md
 todos.md
+bash.exe.stackdump
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
